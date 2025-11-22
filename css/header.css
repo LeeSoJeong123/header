@@ -1,0 +1,31 @@
+.header1 {
+  background-color: #f2f2f2;
+  padding: 11px 33px;
+  text-align: right;
+}
+.header1 span {
+  color: #727272;
+  font-size: 14px;
+  font-family: 'Noto Sans KR';
+  padding: 0 0 0 10px;
+  /* 위 오른쪽 아래쪽 왼쪽 */
+}
+.header2 {
+  padding: 20px 30px;
+}
+.header2 .logo {
+  width: 131px;
+  height: auto;
+}
+.header2 .menubox {
+  float: right;
+}
+.header2 .menubox span {
+  padding: 0 0 0 10px;
+}
+.header2 .menubox .apply {
+  color: #114573;
+}
+.header2 .menubox span img {
+  vertical-align: middle;
+}
